@@ -33,19 +33,19 @@ The EPPO API requires a key issued by EPPO. The downloadable table is kept as a 
 
 ## 4\. Dataset Contents
 
-All files are in `data/processed/`. Columns are described in [`docs/data\_dictionary.md`](docs/data_dictionary.md).
+All files are in `data/processed/`. Columns are described in [`docs/data_dictionary.md`](docs/data_dictionary.md).
 
 |File|One row is|Rows|
 |-|-|-|
-|`ft\_periods.csv`|one Ft billing period as announced by ERC|49|
-|`ft\_monthly.csv`|one month (2011-07 to 2026-12)|186|
-|`ft\_annual.csv`|one calendar year|16|
-|`generation\_annual.csv`|one calendar year (2010-2025), from the EPPO API|16|
-|`generation\_annual\_xlsx.csv`|one calendar year (1986-2025), from the EPPO xlsx table|40|
-|`api\_vs\_xlsx\_check.csv`|one calendar year; API minus xlsx, in GWh|16|
-|`thailand\_ft\_generation\_annual.csv`|one complete year (2012-2025), Ft joined to generation|14|
-|`ft\_source\_inconsistencies.csv`|a period where ERC's own table is inconsistent|1|
-|`generation\_source\_inconsistencies.csv`|a year where the xlsx table's categories do not sum to its total|3|
+|`ft_periods.csv`|one Ft billing period as announced by ERC|49|
+|`ft_monthly.csv`|one month (2011-07 to 2026-12)|186|
+|`ft_annual.csv`|one calendar year|16|
+|`generation_annual.csv`|one calendar year (2010-2025), from the EPPO API|16|
+|`generation_annual_xlsx.csv`|one calendar year (1986-2025), from the EPPO xlsx table|40|
+|`api_vs_xlsx_check.csv`|one calendar year; API minus xlsx, in GWh|16|
+|`thailand_ft_generation_annual.csv`|one complete year (2012-2025), Ft joined to generation|14|
+|`ft_source_inconsistencies.csv`|a period where ERC's own table is inconsistent|1|
+|`generation_source_inconsistencies.csv`|a year where the xlsx table's categories do not sum to its total|3|
 
 ## 5\. Methodology
 
@@ -72,7 +72,7 @@ Checks run inside the scripts. Most stop the run with an error if they fail.
 
 **Cross-check between two EPPO channels**
 
-* for 2010-2025, the API values and EPPO's downloadable xlsx table agree in every category (no difference above 0.0001 GWh; see `data/processed/api\_vs\_xlsx\_check.csv`). Both come from EPPO, so this checks the extraction and the agreement of the two channels, not EPPO's figures against another organisation.
+* for 2010-2025, the API values and EPPO's downloadable xlsx table agree in every category (no difference above 0.0001 GWh; see `data/processed/api_vs_xlsx_check.csv`). Both come from EPPO, so this checks the extraction and the agreement of the two channels, not EPPO's figures against another organisation.
 
 **Issues found in the sources** (recorded, not hidden):
 
@@ -93,22 +93,22 @@ These are descriptions of the data, not explanations. Details and caveats are in
 
 **Figure 1: Ft over time.** Shaded periods carry an ERC policy footnote.
 
-!\[Ft time series](outputs/figures/01\_ft\_timeseries.png)
+![Ft time series](outputs/figures/01_ft_timeseries.png)
 
 **Figure 2: generation mix, 2012-2025.**
 
-!\[Generation mix](outputs/figures/02\_generation\_mix.png)
+![Generation mix](outputs/figures/02_generation_mix.png)
 
 **Figure 3: annual Ft against gas share and renewable share.**
 
-!\[Ft vs mix](outputs/figures/03\_ft\_vs\_mix.png)
+![Ft vs mix](outputs/figures/03_ft_vs_mix.png)
 
 ## 9\. Outputs
 
 * Data: the CSV files listed in section 4 (`data/processed/`). A Parquet version is planned.
 * Figures: `outputs/figures/` (three PNG files).
-* Documentation: `docs/data\_dictionary.md` and `docs/methodology.md`.
-* Code: `R/` (six scripts) and `run\_all.R`.
+* Documentation: `docs/data_dictionary.md` and `docs/methodology.md`.
+* Code: `R/` (six scripts) and `run_all.R`.
 
 ## 10\. Limitations
 
@@ -136,16 +136,16 @@ Package versions are pinned in `renv.lock`.
 
 1. Clone the repository and open R at its root folder.
 2. The raw data is included (`data/raw/erc/` for Ft, `data/raw/eppo/` for generation), so no key is needed.
-3. To reproduce the exact Ft values, set `html\_file` near the top of `R/04\_scrape\_ft.R` to the stored snapshot in `data/raw/erc/`. Leave it as `NULL` to download the live page instead.
+3. To reproduce the exact Ft values, set `html_file` near the top of `R/04_scrape_ft.R` to the stored snapshot in `data/raw/erc/`. Leave it as `NULL` to download the live page instead.
 4. Run:
 
 ```r
-source("run\_all.R")
+source("run_all.R")
 ```
 
-This runs, in order: `R/01\_read\_eppo\_xlsx.R`, `R/03\_build\_generation.R`, `R/04\_scrape\_ft.R`, `R/05\_merge\_ft\_generation.R`, `R/06\_plots.R`.
+This runs, in order: `R/01_read_eppo_xlsx.R`, `R/03_build_generation.R`, `R/04_scrape_ft.R`, `R/05_merge_ft_generation.R`, `R/06_plots.R`.
 
-To fetch fresh data from the EPPO API you need your own key from EPPO. Save it in a file named `.Renviron` in the repository root as `EPPO\_AUTH=<your key>`. This file is ignored by git and must never be committed. Restart R and set `fetch\_api <- TRUE` in `run\_all.R`, which adds `R/02\_fetch\_eppo\_api.R` to the run.
+To fetch fresh data from the EPPO API you need your own key from EPPO. Save it in a file named `.Renviron` in the repository root as `EPPO_AUTH=<your key>`. This file is ignored by git and must never be committed. Restart R and set `fetch_api <- TRUE` in `run_all.R`, which adds `R/02_fetch_eppo_api.R` to the run.
 
 ## Relationship to Ember's existing data
 
@@ -169,7 +169,7 @@ I used Claude (Anthropic's AI assistant, in a chat interface) throughout this pr
 * Claude recomputed several results separately, in Python, from the same source files: EPPO category sums and shares, the 2012-2025 correlations (matching the R output) and several annual Ft averages worked out by hand from the ERC table.
 * Claude compared the scraper's logic with the saved ERC HTML and the figures with these tables. I looked at each figure, and revised the layout where labels overlapped.
 * A flaw that review caught: the 2026 year was first flagged as a complete year in the Ft annual table although it was unfinished; it is now excluded using a fixed snapshot date.
-* I compared N rows of `ft\_periods.csv` with the ERC page by eye".
+* I compared N rows of `ft_periods.csv` with the ERC page by eye".
 
 AI-generated text and code can contain errors that look plausible, so please report anything that looks wrong.
 
