@@ -147,13 +147,9 @@ This runs, in order: `R/01_read_eppo_xlsx.R`, `R/03_build_generation.R`, `R/04_s
 
 To fetch fresh data from the EPPO API you need your own key from EPPO. Save it in a file named `.Renviron` in the repository root as `EPPO_AUTH=<your key>`. This file is ignored by git and must never be committed. Restart R and set `fetch_api <- TRUE` in `run_all.R`, which adds `R/02_fetch_eppo_api.R` to the run.
 
-## Relationship to Ember's existing data
-
-Ember's yearly electricity data already covers Thailand's generation. This project uses EPPO, the national source, as its generation source, and has **not** yet compared the two. The new part is the Ft series, built as an open table with its validation, and the joined view with the generation mix. A comparison of EPPO and Ember generation figures is a natural next step.
-
 ## How AI was used and how I checked it
 
-I used Claude (Anthropic's AI assistant, in a chat interface) throughout this project: to plan the repository, to write and revise the R scripts, to draft the documentation, and to review output that I pasted back.
+I used Claude throughout this project: to plan the repository, to write and revise the R scripts, to draft the documentation, and to review output that I pasted back.
 
 **How the work was split.**
 
