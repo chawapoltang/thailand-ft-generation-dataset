@@ -174,7 +174,7 @@ I used Claude (Anthropic's AI assistant, in a chat interface) throughout this pr
 AI-generated text and code can contain errors that look plausible, so please report anything that looks wrong.
 
 ## Contact
-Chawapol Tangsirichoochual
+Chawapol Tangsirichoochuay
 chawapol.tang@gmail.com
 https://github.com/chawapoltang/
 
