@@ -1,0 +1,50 @@
+start_month,end_month,ft_satang_per_kwh,ft_other_types,change_reported,change_other_reported,policy_note,period_label,source_url
+2011-07-01,2011-08-01,-6,-6,NA,NA,NA,กรกฎาคม - สิงหาคม 2554,https://www.erc.or.th/th/automatic
+2011-09-01,2011-12-01,-6,-6,0,0,NA,กันยายน - ธันวาคม 2554,https://www.erc.or.th/th/automatic
+2012-01-01,2012-04-01,0,0,6,6,NA,มกราคม - เมษายน 2555,https://www.erc.or.th/th/automatic
+2012-05-01,2012-05-01,0,0,0,0,NA,พฤษภาคม 2555,https://www.erc.or.th/th/automatic
+2012-06-01,2012-08-01,30,30,30,30,NA,มิถุนายน - สิงหาคม 2555,https://www.erc.or.th/th/automatic
+2012-09-01,2012-12-01,48,48,18,18,NA,กันยายน - ธันวาคม 2555,https://www.erc.or.th/th/automatic
+2013-01-01,2013-04-01,52.04,52.04,4.04,4.04,NA,มกราคม - เมษายน 2556,https://www.erc.or.th/th/automatic
+2013-05-01,2013-08-01,46.92,46.92,-5.12,-5.12,NA,พฤษภาคม - สิงหาคม 2556,https://www.erc.or.th/th/automatic
+2013-09-01,2013-12-01,54,54,7.08,7.08,NA,กันยายน - ธันวาคม 2556,https://www.erc.or.th/th/automatic
+2014-01-01,2014-04-01,59,59,5,5,NA,มกราคม - เมษายน 2557,https://www.erc.or.th/th/automatic
+2014-05-01,2014-08-01,69,69,10,10,NA,พฤษภาคม - สิงหาคม 2557,https://www.erc.or.th/th/automatic
+2014-09-01,2014-12-01,69,69,0,0,NA,กันยายน - ธันวาคม 2557,https://www.erc.or.th/th/automatic
+2015-01-01,2015-04-01,58.96,58.96,-10.04,-10.04,NA,มกราคม - เมษายน 2558,https://www.erc.or.th/th/automatic
+2015-05-01,2015-08-01,49.61,49.61,-9.35,-9.35,NA,พฤษภาคม - สิงหาคม 2558,https://www.erc.or.th/th/automatic
+2015-09-01,2015-10-01,46.38,46.38,-3.23,-3.23,NA,กันยายน - ตุลาคม 2558,https://www.erc.or.th/th/automatic
+2015-11-01,2015-12-01,-3.23,-3.23,-49.61,-49.61,NA,พฤศจิกายน - ธันวาคม 2558,https://www.erc.or.th/th/automatic
+2016-01-01,2016-04-01,-4.8,-4.8,-1.57,-1.57,NA,มกราคม - เมษายน 2559,https://www.erc.or.th/th/automatic
+2016-05-01,2016-08-01,-33.29,-33.29,-28.49,-28.49,NA,พฤษภาคม - สิงหาคม 2559,https://www.erc.or.th/th/automatic
+2016-09-01,2016-12-01,-33.29,-33.29,0,0,NA,กันยายน - ธันวาคม 2559,https://www.erc.or.th/th/automatic
+2017-01-01,2017-04-01,-37.29,-37.29,-4,-4,NA,มกราคม - เมษายน 2560,https://www.erc.or.th/th/automatic
+2017-05-01,2017-08-01,-24.77,-24.77,12.52,12.52,NA,พฤษภาคม - สิงหาคม 2560,https://www.erc.or.th/th/automatic
+2017-09-01,2017-12-01,-15.9,-15.9,8.87,8.87,NA,กันยายน - ธันวาคม 2560,https://www.erc.or.th/th/automatic
+2018-01-01,2018-04-01,-15.9,-15.9,0,0,NA,มกราคม - เมษายน 2561,https://www.erc.or.th/th/automatic
+2018-05-01,2018-08-01,-15.9,-15.9,0,0,NA,พฤษภาคม - สิงหาคม 2561,https://www.erc.or.th/th/automatic
+2018-09-01,2018-12-01,-15.9,-15.9,0,0,NA,กันยายน - ธันวาคม 2561,https://www.erc.or.th/th/automatic
+2019-01-01,2019-04-01,-11.6,-11.6,4.3,4.3,NA,มกราคม - เมษายน 2562,https://www.erc.or.th/th/automatic
+2019-05-01,2019-08-01,-11.6,-11.6,0,0,NA,พฤษภาคม - สิงหาคม 2562,https://www.erc.or.th/th/automatic
+2019-09-01,2019-12-01,-11.6,-11.6,0,0,NA,กันยายน - ธันวาคม 2562,https://www.erc.or.th/th/automatic
+2020-01-01,2020-04-01,-11.6,-11.6,0,0,NA,มกราคม - เมษายน 2563,https://www.erc.or.th/th/automatic
+2020-05-01,2020-08-01,-11.6,-11.6,0,0,NA,พฤษภาคม - สิงหาคม 2563,https://www.erc.or.th/th/automatic
+2020-09-01,2020-12-01,-12.43,-12.43,-0.83,-0.83,NA,กันยายน - ธันวาคม 2563,https://www.erc.or.th/th/automatic
+2021-01-01,2021-04-01,-15.32,-15.32,-2.89,-2.89,NA,มกราคม - เมษายน 2564,https://www.erc.or.th/th/automatic
+2021-05-01,2021-08-01,-15.32,-15.32,0,0,NA,พฤษภาคม - สิงหาคม 2564,https://www.erc.or.th/th/automatic
+2021-09-01,2021-12-01,-15.32,-15.32,0,0,NA,กันยายน - ธันวาคม 2564,https://www.erc.or.th/th/automatic
+2022-01-01,2022-04-01,1.39,1.39,16.71,16.71,NA,มกราคม - เมษายน 2565,https://www.erc.or.th/th/automatic
+2022-05-01,2022-08-01,24.77,24.77,23.38,23.38,NA,พฤษภาคม - สิงหาคม 2565,https://www.erc.or.th/th/automatic
+2022-09-01,2022-12-01,93.43,93.43,68.66,68.66,NA,กันยายน - ธันวาคม 2565,https://www.erc.or.th/th/automatic
+2023-01-01,2023-04-01,93.43,154.92,0,64.49,NEPC 8/2565: gas allocated to residential users first,มกราคม - เมษายน 2566,https://www.erc.or.th/th/automatic
+2023-05-01,2023-08-01,91.19,91.19,-2.24,-63.73,NA,พฤษภาคม - สิงหาคม 2566,https://www.erc.or.th/th/automatic
+2023-09-01,2023-12-01,20.48,20.48,-70.71,-70.71,Cabinet 18 Sep 2023 relief measure,กันยายน - ธันวาคม 2566,https://www.erc.or.th/th/automatic
+2024-01-01,2024-04-01,39.72,39.72,19.24,19.24,Cabinet 19 Dec 2023 relief measure,มกราคม - เมษายน 2567,https://www.erc.or.th/th/automatic
+2024-05-01,2024-08-01,39.72,39.72,0,0,NA,พฤษภาคม - สิงหาคม 2567,https://www.erc.or.th/th/automatic
+2024-09-01,2024-12-01,39.72,39.72,0,0,NA,กันยายน - ธันวาคม 2567,https://www.erc.or.th/th/automatic
+2025-01-01,2025-04-01,36.72,36.72,-3,-3,NA,มกราคม - เมษายน 2568,https://www.erc.or.th/th/automatic
+2025-05-01,2025-08-01,19.72,19.72,-17,-17,Cabinet 1 Apr 2025 target tariff <= 3.99 THB/kWh,พฤษภาคม - สิงหาคม 2568,https://www.erc.or.th/th/automatic
+2025-09-01,2025-12-01,15.72,15.72,-4,-4,NA,กันยายน - ธันวาคม 2568,https://www.erc.or.th/th/automatic
+2026-01-01,2026-04-01,9.72,9.72,-6,-6,NA,มกราคม - เมษายน 2569,https://www.erc.or.th/th/automatic
+2026-05-01,2026-08-01,16.23,16.23,6.51,6.51,NA,พฤษภาคม - สิงหาคม 2569,https://www.erc.or.th/th/automatic
+2026-09-01,2026-12-01,16.23,16.23,0,0,NA,กันยายน - ธันวาคม 2569,https://www.erc.or.th/th/automatic

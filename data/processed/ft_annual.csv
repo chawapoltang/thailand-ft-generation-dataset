@@ -1,0 +1,17 @@
+year,n_months,ft_avg_satang_per_kwh,is_full_year,is_complete_year,coverage_note
+2011,6,-6,FALSE,FALSE,partial: ERC series starts Jul 2011
+2012,12,23.5,TRUE,TRUE,complete
+2013,12,50.986666666666665,TRUE,TRUE,complete
+2014,12,65.66666666666667,TRUE,TRUE,complete
+2015,12,43.38166666666667,TRUE,TRUE,complete
+2016,12,-23.793333333333333,TRUE,TRUE,complete
+2017,12,-25.986666666666665,TRUE,TRUE,complete
+2018,12,-15.9,TRUE,TRUE,complete
+2019,12,-11.6,TRUE,TRUE,complete
+2020,12,-11.876666666666667,TRUE,TRUE,complete
+2021,12,-15.32,TRUE,TRUE,complete
+2022,12,39.86333333333334,TRUE,TRUE,complete
+2023,12,68.36666666666667,TRUE,TRUE,complete
+2024,12,39.72,TRUE,TRUE,complete
+2025,12,24.053333333333335,TRUE,TRUE,complete
+2026,12,14.06,TRUE,FALSE,year not finished: Ft announced for all periods but generation incomplete
